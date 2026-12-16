@@ -22,4 +22,4 @@ Die Insel anklicken, die Wiedergabe pausieren, die Zeitleiste verschieben oder d
 
 ## Herkunft und Lizenz
 
-Das Intel-Projekt baut auf [Vorssaint Utils 3.4.4](https://github.com/vorssaint/vorssaint-utils/tree/d9c7f4a77e809405facd4d71289ec58a29e46380) auf. Diese eigenständige Arbeitsprobe ist eine inoffizielle Anpassung. Am 16.12.2026 wurden mit KI-Unterstützung die Musikansichten isoliert und das Demofenster, die Beispieldaten und die simulierte Wiedergabe ergänzt. Der Quellcode steht unter [GPL-3.0-or-later](LICENSE).
+Das Intel-Projekt baut auf [Vorssaint Utils 3.4.4](https://github.com/vorssaint/vorssaint-utils/tree/d9c7f4a77e809405facd4d71289ec58a29e46380) auf. Diese eigenständige Arbeitsprobe ist eine inoffizielle Anpassung. Die Anpassungen wurden vollständig mit KI umgesetzt. Dazu gehören die isolierten Musikansichten, das Demofenster, die Beispieldaten und die simulierte Wiedergabe. Der Quellcode steht unter [GPL-3.0-or-later](LICENSE).
