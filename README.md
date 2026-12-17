@@ -2,9 +2,9 @@
 
 Für meinen Intel-iMac mit macOS Ventura wollte ich Musik steuern, den nächsten Termin sehen und auf zuletzt kopierte Inhalte zugreifen, ohne jedes Mal das Fenster zu wechseln. Die **Floating Island** bündelt diese Funktionen am oberen Bildschirmrand. In den Einstellungen lässt sich festlegen, welche Elemente erscheinen und in welcher Reihenfolge.
 
-**[Interaktive Demo herunterladen](https://github.com/Kmds665/intel-mac-utilities-showcase/raw/refs/heads/main/Floating-Island.html)** · [HTML-Quellcode ansehen](Floating-Island.html) · [SwiftUI-Beispiel](Island.swift)
+**[Interaktive Demo herunterladen](https://github.com/Kmds665/intel-mac-utilities-showcase/raw/refs/heads/main/Intel-Mac-Utilities-Demo.zip)** · [HTML-Quellcode ansehen](Floating-Island.html) · [SwiftUI-Beispiel](Island.swift)
 
-Öffne die heruntergeladene Datei per Doppelklick im Browser. Die Demo läuft offline mit Beispieldaten. Sie benötigt weder ein Konto noch macOS und greift auf keine Systemfunktionen oder persönlichen Dateien zu.
+Entpacke die ZIP-Datei und öffne `Floating-Island.html` per Doppelklick im Browser. Die Demo läuft offline mit Beispieldaten. Sie benötigt weder ein Konto noch macOS und greift auf keine Systemfunktionen oder persönlichen Dateien zu.
 
 ## In einer Minute ausprobieren
 
