@@ -1,5 +1,7 @@
 # Floating Island · Musikansicht für macOS
 
+![Die Insel klappt auf, pausiert die Wiedergabe und wechselt zwischen drei Beispieltiteln.](preview.gif)
+
 Wie lässt sich Musik steuern, wenn am oberen Bildschirmrand nur wenig Platz ist? Die kompakte Insel zeigt Cover und Equalizer. Ein Klick öffnet die Musikansicht mit Zeitleiste und Wiedergabesteuerung.
 
 Diese Arbeitsprobe zeigt einen Ausschnitt aus dem Projekt **Intel Mac Utilities** für macOS Ventura. Die SwiftUI-Komponenten für die kompakte Ansicht, die Form, den Equalizer und die Musikkarte stammen aus dem Ventura-Prototyp. Die Vorschau stellt sie in einem eigenen Fenster dar. Drei fiktive Musiktitel ersetzen den Zugriff auf laufende Apps.
